@@ -1,0 +1,144 @@
+
+/* General styles for body and header */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+
+/* Seat selection section styles */
+.seat-selection {
+    padding: 20px;
+    text-align: center;
+}
+
+.bus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Styles for rows of seats */
+.row {
+    display: flex;
+    justify-content: center;
+    margin: 5px 0; /* Adjusts spacing between rows */
+}
+
+/* Styles for individual seats */
+.seat {
+    width: 50px; /* Width of each seat */
+    height: 50px; /* Height of each seat */
+    margin: 0 5px; /* Space between seats */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.seat:hover {
+    background-color: #efe4b1; /* Change color on hover */
+}
+
+/* Selected seat styles */
+.seat.selected {
+    background-color: #4CAF50; /* Highlight selected seat */
+    color: white;
+}
+
+/* Occupied seat styles */
+.seat.occupied {
+    background-color: #ff4d4d; /* Color for occupied seats */
+    cursor: not-allowed; /* Prevent selection */
+}
+
+/* Confirm button styles */
+.confirm-button,.submit,.goBack {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #78d3cb; /* Darker shade on hover */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+
+.confirm-button:hover {
+    background-color: #2570e1; /* Darker shade on hover */
+}
+.goBack:hover{
+    background-color: #2570e1; /* Darker shade on hover */
+}
+
+.submit:hover {
+    background-color: #2570e1; /* Darker shade on hover */
+}
+
+.form-container{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px; /* Adjusted width */
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    text-align: center;
+    margin-top: 350px;
+    z-index: auto;
+}
+input {
+    width: 300px;
+    height: 40px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: 16px;    
+}
+input:hover{
+    background-color: #ffffffde;
+}
+
+.form-container h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+/* Form elements styling */
+form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: 16px;
+}

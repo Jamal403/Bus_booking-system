@@ -1,0 +1,204 @@
+
+
+
+.seat-selection {
+    text-align: center;
+    margin: 20px;
+}
+
+.bus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    margin: 5px 0;
+}
+
+.seat {
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    background-color: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.seat.selected {
+    background-color: #4caf50; /* Green color for selected seats */
+    color: white;
+}
+.seat {
+  width: 50px;
+  height: 50px;
+  background-color: #444451;
+  margin: 3px;
+  border-radius: 5px;
+}
+
+.seat.selected {
+  background-color: #6feaf6;
+}
+
+.seat.occupied {
+  background-color: #fff;
+}
+
+.seat:nth-of-type(2n) {
+  margin-right: 20px;
+}
+
+.confirm-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #35424a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 200px;
+}
+
+.confirm-button:hover {
+    background-color: #455a64;
+}
+.seat:last-child {
+    margin-right: 0;
+}
+.last-row .seat{
+    margin-right: 0;
+}
+/* General styles for body and header */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+
+/* Seat selection section styles */
+.seat-selection {
+    padding: 20px;
+    text-align: center;
+}
+
+.bus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Styles for rows of seats */
+.row {
+    display: flex;
+    justify-content: center;
+    margin: 5px 0; /* Adjusts spacing between rows */
+}
+
+/* Styles for individual seats */
+.seat {
+    width: 50px; /* Width of each seat */
+    height: 50px; /* Height of each seat */
+    margin: 0 5px; /* Space between seats */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.seat:hover {
+    background-color: #efe4b1; /* Change color on hover */
+}
+
+/* Selected seat styles */
+.seat.selected {
+    background-color: #4CAF50; /* Highlight selected seat */
+    color: white;
+}
+
+/* Occupied seat styles */
+.seat.occupied {
+    background-color: #ff4d4d; /* Color for occupied seats */
+    cursor: not-allowed; /* Prevent selection */
+}
+
+/* Confirm button styles */
+.confirm-button,.submit,.goBack {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #78d3cb; /* Darker shade on hover */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit,.goBack {
+    margin-bottom: 200px;
+}
+
+.confirm-button:hover {
+    background-color: #2570e1; /* Darker shade on hover */
+}
+.goBack:hover{
+    background-color: #2570e1; /* Darker shade on hover */
+}
+
+.submit:hover {
+    background-color: #2570e1; /* Darker shade on hover */
+}
+
+.form-container{
+    display: flex;
+    flex-direction: column;
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 20px 0;
+    width: 450px;
+    height: 600px;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background-color: wheat;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(227, 228, 237, 0.37);
+    border: 1.5px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(30px);
+    box-shadow: #35424a;
+    justify-items: center;
+    
+}
+
+
+
+input {
+    width: 300px;
+    height: 40px;
+}
+
+input {
+    margin-bottom: 25px;
+    border-radius: 25px;
+    border-color: #cccccc00;
+    background-color: #d9d6d687;
+    text-align: center;    
+}
+input:hover{
+    background-color: #ffffffde;
+}

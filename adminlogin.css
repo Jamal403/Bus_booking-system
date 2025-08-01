@@ -1,0 +1,93 @@
+body{
+    background-image: url(gallery/DSCF1438-scaled-e1590527631505.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+}
+.login {
+    padding: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 400px;
+    height: 500px;
+    border: 2px solid #ffffff00;
+    border-radius: 10px;
+    text-align: center;
+    backdrop-filter: blur(30px);
+    background-color: #092b4c5f;
+    box-shadow: 5px #00000041;
+}
+
+h1{
+    color: #dfdeded5;
+    padding: 10px;
+}
+
+form{
+    height: 400px;
+    padding: 1rem 0 10px 0;
+}
+
+#type, #pass{
+    width: 100%;
+    height: 50px;
+    margin-bottom: 1rem;
+    border: 2px solid #ffffff10;
+    background: #68f5cb25;
+    padding: 10px;
+    color: #fff;
+    border-radius: 20px;
+}
+
+#typeu::placeholder, #pass::placeholder{
+    color: #fff;
+}
+
+#type:focus, #pass:focus{
+    outline: none;
+}
+
+.verification{
+    display: inline-block;
+}
+
+.forgot-container{
+    display: inline;
+    float: right;
+}
+
+.forgot-container a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.forgot-container a:hover{
+    text-decoration: underline;
+}
+
+button{
+    width: 100%;
+    height: 50px;
+    font-size: 20px;
+    color: #000;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+button:hover{
+    background: linear-gradient(
+        320deg,
+        #7f00ff,
+        #e100ff
+    );
+    color: #fff;
+    border: 2px solid #fff;
+}
